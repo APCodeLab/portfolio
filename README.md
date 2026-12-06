@@ -1,8 +1,8 @@
-﻿# 🚀 APCodeLab's Portfolio (`portfolio-template`)
+# ?? APCodeLab's Portfolio (`portfolio`)
 
 <div align="center">
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Portfolio-brightgreen?style=for-the-badge&logo=github)](https://apcodelab.github.io/portfolio-template/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Portfolio-brightgreen?style=for-the-badge&logo=github)](https://apcodelab.github.io/portfolio/)
 [![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](./LICENSE)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
@@ -11,13 +11,13 @@
 
 **Full-Stack Software Developer Portfolio | Interactive UI, Modern Animations & Built-in Anti-Piracy Controller**
 
-[🌐 View Live Website](https://apcodelab.github.io/portfolio-template/) • [🛡️ DMCA & Security Guide](./DMCA_TAKEDOWN_GUIDE.md) • [📩 Contact Me](#-contact--connect)
+[?? View Live Website](https://apcodelab.github.io/portfolio/) � [??? DMCA & Security Guide](./DMCA_TAKEDOWN_GUIDE.md) � [?? Contact Me](#-contact--connect)
 
 </div>
 
 ---
 
-## 📌 Table of Contents
+## ?? Table of Contents
 
 - [Overview](#-overview)
 - [Key Features](#-key-features)
@@ -30,7 +30,7 @@
 
 ---
 
-## 📖 Overview
+## ?? Overview
 
 Welcome to the official repository for **APCodeLab's Personal Portfolio Website**. This project showcases full-stack web development projects, technical skills, professional experience, education, and an interactive contact interface.
 
@@ -38,24 +38,24 @@ It features modern glassmorphism aesthetic elements, smooth scroll-driven animat
 
 ---
 
-## ✨ Key Features
+## ? Key Features
 
-- 🌓 **Dynamic Dark / Light Mode**: Seamless theme toggling with preference persistence.
-- 📱 **Fully Responsive Layout**: Mobile-first design optimized across desktop, tablet, and smartphone screens.
-- 🎨 **Modern Glassmorphism & Animations**: Powered by custom CSS design tokens and **AOS (Animate On Scroll)** library.
-- 📂 **Interactive Sections**:
+- ?? **Dynamic Dark / Light Mode**: Seamless theme toggling with preference persistence.
+- ?? **Fully Responsive Layout**: Mobile-first design optimized across desktop, tablet, and smartphone screens.
+- ?? **Modern Glassmorphism & Animations**: Powered by custom CSS design tokens and **AOS (Animate On Scroll)** library.
+- ?? **Interactive Sections**:
   - **Hero**: Introduction with availability status indicator and quick actions.
   - **About**: Personal profile summary and core focus areas.
   - **Skills**: Categorized skill tags (Frontend, Backend, Tools, Databases).
   - **Projects**: Visual cards detailing full-stack applications with demo links.
   - **Experience & Education**: Timeline view of career background and qualifications.
   - **Contact Form**: Direct contact form integration.
-- 📄 **Resume**: View the PDF resume in a new browser tab (`Resume.pdf`).
-- 🛡️ **Anti-Piracy & Domain-Lock Controller**: Integrated client-side security engine (`security.js`) preventing unauthorized public mirror hosting.
+- ?? **Resume**: View the PDF resume in a new browser tab (`Resume.pdf`).
+- ??? **Anti-Piracy & Domain-Lock Controller**: Integrated client-side security engine (`security.js`) preventing unauthorized public mirror hosting.
 
 ---
 
-## 🛠️ Tech Stack
+## ??? Tech Stack
 
 - **Frontend Core**: HTML5, Vanilla CSS3 (Custom CSS Tokens), JavaScript (ES6+)
 - **UI Framework**: Bootstrap 5
@@ -65,30 +65,30 @@ It features modern glassmorphism aesthetic elements, smooth scroll-driven animat
 
 ---
 
-## 📂 Repository Structure
+## ?? Repository Structure
 
 ```micro
-portfolio-template/
-│
-├── index.html                # Main Portfolio Landing Page
-├── LICENSE                   # Proprietary & Copyright License Terms
-├── DMCA_TAKEDOWN_GUIDE.md    # Security Forensics & DMCA Takedown Documentation
-├── README.md                 # Project Overview & Guide (You are here)
-│
-└── assets/
-    ├── css/
-    │   └── style.css         # Main Custom Design System & CSS Styles
-    ├── js/
-    │   ├── main.js           # Navigation, Theme Switcher & Interactive Logic
-    │   └── security.js       # Anti-Piracy & Domain-Lock Controller
-    ├── files/
-    │   └── Resume.pdf   # Resume PDF File
-    └── images/               # Project Screenshots, Avatar & Graphics
+portfolio/
+�
++-- index.html                # Main Portfolio Landing Page
++-- LICENSE                   # Proprietary & Copyright License Terms
++-- DMCA_TAKEDOWN_GUIDE.md    # Security Forensics & DMCA Takedown Documentation
++-- README.md                 # Project Overview & Guide (You are here)
+�
++-- assets/
+    +-- css/
+    �   +-- style.css         # Main Custom Design System & CSS Styles
+    +-- js/
+    �   +-- main.js           # Navigation, Theme Switcher & Interactive Logic
+    �   +-- security.js       # Anti-Piracy & Domain-Lock Controller
+    +-- files/
+    �   +-- Resume.pdf   # Resume PDF File
+    +-- images/               # Project Screenshots, Avatar & Graphics
 ```
 
 ---
 
-## 💻 Local Setup & Development
+## ?? Local Setup & Development
 
 You are welcome to clone and run this portfolio locally on your machine for personal study or educational evaluation.
 
@@ -100,8 +100,8 @@ You are welcome to clone and run this portfolio locally on your machine for pers
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/apcodelab/portfolio-template.git
-   cd portfolio-template
+   git clone https://github.com/apcodelab/portfolio.git
+   cd portfolio
    ```
 
 2. **Launch the Project:**
@@ -110,7 +110,7 @@ You are welcome to clone and run this portfolio locally on your machine for pers
 
 ---
 
-## 🛡️ Security & Anti-Piracy Protection
+## ??? Security & Anti-Piracy Protection
 
 This repository includes an integrated **Security Controller** (`assets/js/security.js`).
 
@@ -121,7 +121,7 @@ For details on security alerts and DMCA enforcement, refer to [DMCA_TAKEDOWN_GUI
 
 ---
 
-## 📜 License & Usage Policy
+## ?? License & Usage Policy
 
 Copyright (c) 2026 **APCodeLab**. All Rights Reserved.
 
@@ -133,10 +133,10 @@ See the full terms in the [LICENSE](./LICENSE) file.
 
 ---
 
-## 📩 Contact & Connect
+## ?? Contact & Connect
 
-- 🌐 **Live Website**: [apcodelab.github.io/portfolio-template](https://apcodelab.github.io/portfolio-template/)
-- 💻 **GitHub**: [@apcodelab](https://github.com/apcodelab)
+- ?? **Live Website**: [apcodelab.github.io/portfolio](https://apcodelab.github.io/portfolio/)
+- ?? **GitHub**: [@apcodelab](https://github.com/apcodelab)
 
 ---
 
