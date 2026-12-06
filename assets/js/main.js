@@ -11,7 +11,7 @@
         const isOk = allowed.some(d => current === d || current.endsWith('.' + d));
 
         if (!isOk) {
-            document.documentElement.innerHTML = '<div style="background:#090a0f;color:#ef4444;height:100vh;display:flex;align-items:center;justify-content:center;font-family:sans-serif;text-align:center;padding:20px;"><div><h1 style="font-size:32px;">?? UNAUTHORIZED DOMAIN</h1><p style="color:#9ca3af;margin-top:10px;">Domain deployment is restricted to official owner domain.</p><p style="color:#ef4444;margin-top:15px;">Original Owner: APCodeLab</p></div></div>';
+            document.documentElement.innerHTML = '<div style="background:#090a0f;color:#ef4444;height:100vh;display:flex;align-items:center;justify-content:center;font-family:sans-serif;text-align:center;padding:20px;"><div><h1 style="font-size:32px;">🛑 UNAUTHORIZED DOMAIN</h1><p style="color:#9ca3af;margin-top:10px;">Domain deployment is restricted to official owner domain.</p><p style="color:#ef4444;margin-top:15px;">Original Owner: APCodeLab</p></div></div>';
             throw new Error('Unauthorized Domain Execution Terminated.');
         }
     }
@@ -546,11 +546,11 @@ const initContactForm = () => {
         const messageVal = fields.message.input ? fields.message.input.value.trim() : '';
 
         // Build pre-formatted WhatsApp message
-        const whatsappText = `?? *New Portfolio Contact Inquiry*\n\n` +
-            `?? *Name:* ${nameVal}\n` +
-            `?? *Email:* ${emailVal}\n` +
-            `?? *Subject:* ${subjectVal}\n\n` +
-            `?? *Message:*\n${messageVal}`;
+        const whatsappText = `👋 *New Portfolio Contact Inquiry*\n\n` +
+            `👤 *Name:* ${nameVal}\n` +
+            `📧 *Email:* ${emailVal}\n` +
+            `📌 *Subject:* ${subjectVal}\n\n` +
+            `💬 *Message:*\n${messageVal}`;
 
         const phoneNumber = '918928303867';
         const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappText)}`;
